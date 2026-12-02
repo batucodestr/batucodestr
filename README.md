@@ -1,4 +1,4 @@
-# Backend & AI/ML | CEIT @ IUC
+# Backend Developer | Python (Django, DRF) & .NET (ASP.NET Core, EF Core) | PostgreSQL | REST APIs
 
 <br />
 
