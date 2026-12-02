@@ -1,4 +1,4 @@
-# Backend Developer | Python (Django, DRF) & .NET (ASP.NET Core, EF Core) | PostgreSQL | REST APIs
+# Backend Developer | Python (Django, DRF) & .NET (ASP.NET Core, EF Core) | PostgreSQL | REST APIs | Deep Learning 
 
 <br />
 
