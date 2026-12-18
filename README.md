@@ -1,4 +1,4 @@
-## Software Developer (Python, .NET) | AI Security
+## Software Developer | AI Security
 
 <br />
 
