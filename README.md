@@ -1,4 +1,4 @@
-## Backend Developer | Python (Django, DRF) & .NET (ASP.NET Core, EF Core) | PostgreSQL | REST APIs | Deep Learning | E2E Systems | AI/LLM Security
+## Software Developer (Python, .NET) | AI Security
 
 <br />
 
